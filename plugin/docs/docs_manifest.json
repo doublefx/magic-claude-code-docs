@@ -166,8 +166,8 @@
     "desktop.md": {
       "original_url": "https://code.claude.com/docs/en/desktop.md",
       "title": "Desktop application",
-      "hash": "f6d4e8c74628f6c465af402431a7a56a6a09daaf0ed0c1a5ab055208d2ef1fb0",
-      "last_updated": "2026-11-29T19:38:32.383232"
+      "hash": "9ce0ce1f6ce678af884121489dc216656d3239bb4f9cbbc780183b6627899aae",
+      "last_updated": "2026-11-30T12:31:43.940928"
     },
     "desktop-linux.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-linux.md",
@@ -184,8 +184,8 @@
     "desktop-scheduled-tasks.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-scheduled-tasks.md",
       "title": "Schedule recurring tasks in Claude Code Desktop",
-      "hash": "3226336bee0d7cbeaadccb4e3dc15f246035b2e3c8c37ba0bd674c0a4d842b85",
-      "last_updated": "2026-11-29T01:44:14.664934"
+      "hash": "e1f442a2fdc43492cfd527608ce543fe67f2503270e3fde7124cea72f6279f62",
+      "last_updated": "2026-11-30T12:31:45.573795"
     },
     "desktop-ios-simulator.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator.md",
@@ -886,8 +886,8 @@
     "settings-reference.md": {
       "original_url": "https://code.claude.com/docs/en/settings-reference.md",
       "title": "All settings",
-      "hash": "577acd39fb1acabfb5628f1077eefba95960c2d532607dade5bbd03e13c1e728",
-      "last_updated": "2026-11-29T01:45:20.620098"
+      "hash": "ef5992b8d7599048b8a46737180a3095a21dcf5da87ec208ece72b536fc596ca",
+      "last_updated": "2026-11-30T12:32:52.360057"
     },
     "settings-example.md": {
       "original_url": "https://code.claude.com/docs/en/settings-example.md",
@@ -1241,13 +1241,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "a86614db78a07a115ef038050a2c4e6912fd5e067ffec0c7be615eb047319b29",
-      "last_updated": "2026-11-29T19:40:15.945437"
+      "hash": "2c309b44e5d44eedfbf10660aea8a819c00af0db5ec44370e76e776db542ba76",
+      "last_updated": "2026-11-30T12:33:29.112746"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-11-29T19:40:15.998266",
-    "fetch_duration_seconds": 118.680583,
+    "last_fetch_completed": "2026-11-30T12:33:29.236512",
+    "fetch_duration_seconds": 120.397347,
     "total_pages_discovered": 221,
     "pages_fetched_successfully": 222,
     "pages_failed": 1,
@@ -1258,7 +1258,7 @@
     "total_files": 207,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-11-29T19:40:15.998466",
+  "last_updated": "2026-11-30T12:33:29.236731",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
