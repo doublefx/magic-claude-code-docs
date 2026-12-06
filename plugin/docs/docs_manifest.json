@@ -316,8 +316,8 @@
     "ship-command-troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/ship-command-troubleshooting.md",
       "title": "Troubleshoot /ship and /steward",
-      "hash": "55c5aba970236aed2b663f4185f67ba9a7dce981f7a24075547559f7550fa883",
-      "last_updated": "2026-12-04T03:40:32.185022"
+      "hash": "734dd55f0eb3417a98250b42a219185eeeef8662c997a02cd5cbd73a23dc84a3",
+      "last_updated": "2026-12-06T22:08:41.930129"
     },
     "code-review-local.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-local.md",
@@ -490,8 +490,8 @@
     "errors.md": {
       "original_url": "https://code.claude.com/docs/en/errors.md",
       "title": "Error reference",
-      "hash": "7f1f93c57889419219422e9d398a334d5308e9347600e194f67287b77039f426",
-      "last_updated": "2026-12-05T22:03:47.088601"
+      "hash": "412270b0b400e08b547b075d3449e060f7c60c70594cc041019fcfb91e3bf847",
+      "last_updated": "2026-12-06T22:08:57.573033"
     },
     "install.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/install.md",
@@ -898,8 +898,8 @@
     "permission-modes.md": {
       "original_url": "https://code.claude.com/docs/en/permission-modes.md",
       "title": "Choose a permission mode",
-      "hash": "faec43cec09e86a365a72bfdce8b3b1a7cc26c012c41204c45c1b2af07af4eed",
-      "last_updated": "2026-12-05T22:04:26.858689"
+      "hash": "6b57da7ecbc54809e4d720201d3b5c21c4a48ef6f78f3c47edb20058aee86960",
+      "last_updated": "2026-12-06T22:09:36.954464"
     },
     "auto-mode-classifier-billing.md": {
       "original_url": "https://code.claude.com/docs/en/auto-mode-classifier-billing.md",
@@ -988,8 +988,8 @@
     "code-mode.md": {
       "original_url": "https://code.claude.com/docs/en/code-mode.md",
       "title": "Run tool calls from code with Code Mode",
-      "hash": "a1d8ef7b1e861cf5b5f5f3bff8440827302511f60b0552081736cfb16d8b78b9",
-      "last_updated": "2026-12-04T03:41:37.339093"
+      "hash": "6dea4556f6c92996a4aab9edc407e8b558989a06f2976f832c46202f500ff14f",
+      "last_updated": "2026-12-06T22:09:45.058912"
     },
     "output-styles.md": {
       "original_url": "https://code.claude.com/docs/en/output-styles.md",
@@ -1042,8 +1042,8 @@
     "env-vars.md": {
       "original_url": "https://code.claude.com/docs/en/env-vars.md",
       "title": "Environment variables",
-      "hash": "94f40a90735f351675c5c3d99c4658820a3e6f0a34d57aab07500c94a656ce1b",
-      "last_updated": "2026-12-05T22:04:40.535271"
+      "hash": "bf70ad9a4307013a44006a898894b14811da44779b54a51e04ab79375be4f3c0",
+      "last_updated": "2026-12-06T22:09:50.459553"
     },
     "tools-reference.md": {
       "original_url": "https://code.claude.com/docs/en/tools-reference.md",
@@ -1235,13 +1235,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "1464462d0cc35a941e560e8103c21c64700b19429dc2940037db3a8e8280172a",
-      "last_updated": "2026-12-05T22:05:01.858423"
+      "hash": "731621ac26a5dc10710c03b79b80eda755ac1754ca1cf5f24b4eb8d83bdb0d23",
+      "last_updated": "2026-12-06T22:10:11.544617"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-05T22:05:01.965814",
-    "fetch_duration_seconds": 119.280959,
+    "last_fetch_completed": "2026-12-06T22:10:11.602685",
+    "fetch_duration_seconds": 117.868664,
     "total_pages_discovered": 220,
     "pages_fetched_successfully": 221,
     "pages_failed": 1,
@@ -1252,7 +1252,7 @@
     "total_files": 206,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-05T22:05:01.965980",
+  "last_updated": "2026-12-06T22:10:11.602812",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
