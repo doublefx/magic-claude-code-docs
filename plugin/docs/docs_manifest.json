@@ -118,8 +118,8 @@
     "vs-code.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code.md",
       "title": "Use Claude Code in VS Code",
-      "hash": "30c558973fc0d524697a3103803b7ce5d98b64704bc335cdedd4b772817ea638",
-      "last_updated": "2026-12-09T02:58:28.821197"
+      "hash": "9b7afa5f84f771d01bb25231b960e99dc1438026591a1fcd69df08974f6e971d",
+      "last_updated": "2026-12-09T15:54:32.241348"
     },
     "jetbrains.md": {
       "original_url": "https://code.claude.com/docs/en/jetbrains.md",
@@ -970,8 +970,8 @@
     "model-config.md": {
       "original_url": "https://code.claude.com/docs/en/model-config.md",
       "title": "Model configuration",
-      "hash": "8b1565b2169d60cf49291d9d714093dcb4373207622073abf92016c087f489ec",
-      "last_updated": "2026-12-07T17:45:42.643925"
+      "hash": "3712fbfdeeb4e8602e9c40d46c604100937d135bb83377a8efcee66f8dc0fcaa",
+      "last_updated": "2026-12-09T15:55:52.207989"
     },
     "fast-mode.md": {
       "original_url": "https://code.claude.com/docs/en/fast-mode.md",
@@ -1042,8 +1042,8 @@
     "env-vars.md": {
       "original_url": "https://code.claude.com/docs/en/env-vars.md",
       "title": "Environment variables",
-      "hash": "80dc9df0399e3d06b2e277f489a46fe36cd561a750bde16995a6ee32fd720f8b",
-      "last_updated": "2026-12-09T02:59:54.688788"
+      "hash": "38445ed6923d027cfcfe0f9b1f26d49b2c16e1c265e985cb8ecf182c61b4cabf",
+      "last_updated": "2026-12-09T15:55:59.266568"
     },
     "tools-reference.md": {
       "original_url": "https://code.claude.com/docs/en/tools-reference.md",
@@ -1235,13 +1235,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "b3f743a645e70dc989bde52a5b994601e1d946e5c3fc0e929d2a0dfb57eb308b",
-      "last_updated": "2026-12-09T03:00:15.706592"
+      "hash": "c88c7befa27a7de2503dc45b3dec597aa94f18475be45f78bd8cf4fc9f34da76",
+      "last_updated": "2026-12-09T15:56:20.572536"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-09T03:00:16.022855",
-    "fetch_duration_seconds": 117.702163,
+    "last_fetch_completed": "2026-12-09T15:56:20.601530",
+    "fetch_duration_seconds": 118.90429,
     "total_pages_discovered": 220,
     "pages_fetched_successfully": 221,
     "pages_failed": 1,
@@ -1252,7 +1252,7 @@
     "total_files": 206,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-09T03:00:16.023053",
+  "last_updated": "2026-12-09T15:56:20.601679",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
