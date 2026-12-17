@@ -16,8 +16,8 @@
       "original_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
       "original_raw_url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
       "source": "claude-code-repository",
-      "hash": "8f2f0579fa4fa66dd5edd37ffe262355d2641d485bf916573bbce3556cc37da1",
-      "last_updated": "2026-12-16T23:39:06.136088"
+      "hash": "717d6e68b33c3574094ea01ab2a31a8c9ebfda92fa6be88cc4ed81750f9bdd2a",
+      "last_updated": "2026-12-17T21:36:59.838473"
     },
     "how-claude-code-works.md": {
       "original_url": "https://code.claude.com/docs/en/how-claude-code-works.md",
@@ -160,14 +160,14 @@
     "desktop-ssh.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ssh.md",
       "title": "SSH sessions in Claude Desktop",
-      "hash": "43b5ffd1139bf5048303de75a01ac09273086577909f58fcb1190fa599c363c4",
-      "last_updated": "2026-12-16T23:37:17.248824"
+      "hash": "ff981425509fe53a61f7b6b3cdbc46e43c21af3a0d865e06c71cc545550fa435",
+      "last_updated": "2026-12-17T21:35:09.152565"
     },
     "desktop-ssh-troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md",
       "title": "Troubleshoot SSH sessions in Claude Desktop",
-      "hash": "392c6c2bcf3696622dc0baac17339070242ad64b65480ffe5ab8b2cfdebeba93",
-      "last_updated": "2026-12-16T23:37:17.782435"
+      "hash": "0e8781d853832379a35fbcff53668acc946afc16f7ad6053e3dd5c51a7efc4a7",
+      "last_updated": "2026-12-17T21:35:09.708952"
     },
     "desktop-ssh-admin.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ssh-admin.md",
@@ -712,8 +712,8 @@
     "authentication.md": {
       "original_url": "https://code.claude.com/docs/en/authentication.md",
       "title": "Authentication",
-      "hash": "b8669bd61ce1a7a8d694e40305226ff9f48c9456dd2bade2e36ede2a9f5e5793",
-      "last_updated": "2026-12-16T23:38:08.878649"
+      "hash": "e2cd790fd6ab16176e8089729c2b1fbe6dedb29b02a689c1039379908ad048ef",
+      "last_updated": "2026-12-17T21:36:01.653685"
     },
     "managed-settings.md": {
       "original_url": "https://code.claude.com/docs/en/managed-settings.md",
@@ -778,8 +778,8 @@
     "google-vertex-ai.md": {
       "original_url": "https://code.claude.com/docs/en/google-vertex-ai.md",
       "title": "Claude Code on Google Cloud's Agent Platform",
-      "hash": "a6afeed72fe01ed1000849250861095567a3bcbee0f71349628496d95e7088d7",
-      "last_updated": "2026-12-16T05:20:51.493985"
+      "hash": "5a28ba87bc711e7f54db0b4d80a15d580ff2a6540308a91bcf6854ca4522ad84",
+      "last_updated": "2026-12-17T21:36:07.683076"
     },
     "microsoft-foundry.md": {
       "original_url": "https://code.claude.com/docs/en/microsoft-foundry.md",
@@ -808,44 +808,44 @@
     "gateways.md": {
       "original_url": "https://code.claude.com/docs/en/gateways.md",
       "title": "Run Claude Code through a gateway",
-      "hash": "cf73e49964ac73862e4b7aad4347746bae1516a26c9c2ed47feb7d2381ad9d27",
-      "last_updated": "2026-12-15T09:02:14.298081"
+      "hash": "a173f599e7b2a2fdbe23daf462d2338f2b1e34dcf35c7c378c60c83da30512f0",
+      "last_updated": "2026-12-17T21:36:10.391232"
     },
     "claude-apps-gateway.md": {
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway.md",
       "title": "Claude apps gateway for Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry",
-      "hash": "86966593524e69cf06af3f98d5dd5f6b3f6dee66896068f5058c08266a48dc2a",
-      "last_updated": "2026-12-16T23:38:18.033047"
+      "hash": "5892258265d0e98c938b928d8efbf16efcd215360f838f04e76634cddc55c5b7",
+      "last_updated": "2026-12-17T21:36:10.935633"
     },
     "claude-apps-gateway-config.md": {
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-config.md",
       "title": "Claude apps gateway configuration",
-      "hash": "c806306b8189ad65bfdcad8f47e65caa8faef4e13bd9515922308fb8801761ea",
-      "last_updated": "2026-12-16T05:20:55.923968"
+      "hash": "cea4c73eba7647ccba2dad2b2f9191602249ff5380f043bda8f4e60be64ac4f9",
+      "last_updated": "2026-12-17T21:36:11.496506"
     },
     "claude-apps-gateway-spend-limits.md": {
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits.md",
       "title": "Claude apps gateway spend limits",
-      "hash": "fb242adc3f43c3c62907aca0b374ff37beae8ecf2bf8efa652ca9d3ffefe8bb1",
-      "last_updated": "2026-12-17T12:01:04.990327"
+      "hash": "2ecae0eef65a8850ce06f5b137d9f9236db9c76a56161686a949f8c002e94743",
+      "last_updated": "2026-12-17T21:36:12.042244"
     },
     "claude-apps-gateway-deploy.md": {
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-deploy.md",
       "title": "Claude apps gateway deployment and operations",
-      "hash": "42cb571fb3a77a6412faae17e963012a577989f577391008d3f5bcb0e9dff906",
-      "last_updated": "2026-12-16T05:20:57.190538"
+      "hash": "4654f1eb57232ebb30a5f388ec94d185ff1b147e3797f3764909d32a2229bcae",
+      "last_updated": "2026-12-17T21:36:12.585571"
     },
     "claude-apps-gateway-on-aws.md": {
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-on-aws.md",
       "title": "Deploy Claude apps gateway on AWS",
-      "hash": "e2cc2dbc2035390034a9d3a6f70c3878e82689c67f000888d47863d80a73bdc7",
-      "last_updated": "2026-12-15T09:02:16.988203"
+      "hash": "664b86f1560c2112ad0f3e205f309685d9205b54c7acc3517cc5f4de96d4af7d",
+      "last_updated": "2026-12-17T21:36:13.134254"
     },
     "claude-apps-gateway-on-gcp.md": {
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-on-gcp.md",
       "title": "Deploy Claude apps gateway on Google Cloud",
-      "hash": "f2296ba6a98fee7f50aeb0932f0cac48de1a13857483d6919aa6ddc77fad32dc",
-      "last_updated": "2026-12-11T02:07:49.957541"
+      "hash": "b26d184587374b11bfb115bfcc01769d16b119f21c01e90359b7222cabaa8091",
+      "last_updated": "2026-12-17T21:36:13.676374"
     },
     "llm-gateway.md": {
       "original_url": "https://code.claude.com/docs/en/llm-gateway.md",
@@ -868,20 +868,20 @@
     "llm-gateway-protocol.md": {
       "original_url": "https://code.claude.com/docs/en/llm-gateway-protocol.md",
       "title": "Claude Code gateway compatibility guide",
-      "hash": "2c64a3564dcd863e72f35c5abb672aade9325bc280485abc60658feac08b9126",
-      "last_updated": "2026-12-17T17:43:37.355320"
+      "hash": "52a980f2923f538361d6ba4ff79ad0084d00c0e140d9060fea1dae4cc7432daa",
+      "last_updated": "2026-12-17T21:36:15.856940"
     },
     "monitoring-usage.md": {
       "original_url": "https://code.claude.com/docs/en/monitoring-usage.md",
       "title": "Monitoring",
-      "hash": "85e20c056d2c4db350fc67b6781f1e1c07c10576760f873ece2137688d1dc3cb",
-      "last_updated": "2026-12-17T17:43:37.898903"
+      "hash": "6ac9c31279693130ef3d4ffc7118199f577df5e2e618634fdebe4cd92919b853",
+      "last_updated": "2026-12-17T21:36:16.420929"
     },
     "costs.md": {
       "original_url": "https://code.claude.com/docs/en/costs.md",
       "title": "Manage costs effectively",
-      "hash": "a9f3ee4e8bfc3996b74096be685e3d021e4ab6af2df6b4aa7d985ddbe89021a7",
-      "last_updated": "2026-12-17T12:01:09.813852"
+      "hash": "587398ea9d194b82cca97694a8ce94f1e75cf399032fbb0b01fc483f8f87a60c",
+      "last_updated": "2026-12-17T21:36:16.972661"
     },
     "analytics.md": {
       "original_url": "https://code.claude.com/docs/en/analytics.md",
@@ -922,8 +922,8 @@
     "settings-reference.md": {
       "original_url": "https://code.claude.com/docs/en/settings-reference.md",
       "title": "All settings",
-      "hash": "768c08ed6a06642650f8eea2207e2ab0ea5577d363db22a55da2e1a347f51a99",
-      "last_updated": "2026-12-17T17:43:42.709932"
+      "hash": "0ff8adbed844698fbf45bd825097a0a7a873f5de10e51db631bc111a4e60536a",
+      "last_updated": "2026-12-17T21:36:21.406959"
     },
     "settings-example.md": {
       "original_url": "https://code.claude.com/docs/en/settings-example.md",
@@ -1295,13 +1295,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "e5068128ce36666ef7cffe5ea3f5553769f31e02852a858cb98e9a0db634bfdd",
-      "last_updated": "2026-12-17T17:44:20.131677"
+      "hash": "0682e93ad1c264f87fd8db092ba23015aa55d49ab28882db9156763acf04afed",
+      "last_updated": "2026-12-17T21:36:59.808111"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-17T17:44:20.197387",
-    "fetch_duration_seconds": 122.863706,
+    "last_fetch_completed": "2026-12-17T21:36:59.838876",
+    "fetch_duration_seconds": 125.430082,
     "total_pages_discovered": 230,
     "pages_fetched_successfully": 231,
     "pages_failed": 1,
@@ -1312,7 +1312,7 @@
     "total_files": 216,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-17T17:44:20.197538",
+  "last_updated": "2026-12-17T21:36:59.839042",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
