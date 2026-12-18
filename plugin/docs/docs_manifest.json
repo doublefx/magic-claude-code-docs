@@ -226,26 +226,26 @@
     "claude-ship.md": {
       "original_url": "https://code.claude.com/docs/en/claude-ship.md",
       "title": "Claude Ship",
-      "hash": "8080d3926f0132198e75c8ba75a7919a9ed43e5041d18f48f537f1e3f359b28a",
-      "last_updated": "2026-12-11T02:06:46.673914"
+      "hash": "950a8cabfb26dfc71b684b1b47475b488e93f5953fdfcdaddbbbc981e46c4442",
+      "last_updated": "2026-12-18T17:00:22.530500"
     },
     "github-enterprise-server.md": {
       "original_url": "https://code.claude.com/docs/en/github-enterprise-server.md",
       "title": "Claude Code with GitHub Enterprise Server",
-      "hash": "db3397508c3fe1f6a5469396528aa8a38dfd0cfbf8640d8d5e04fd1f825a0c96",
-      "last_updated": "2026-12-16T23:37:23.719796"
+      "hash": "2d7489bdfebd676813b8d55cd942c706b60d6a5a521d2ee62a03ebcec7d89099",
+      "last_updated": "2026-12-18T17:00:23.146349"
     },
     "code-review.md": {
       "original_url": "https://code.claude.com/docs/en/code-review.md",
       "title": "Code Review",
-      "hash": "4fe7298368f1a7669386eb17545ed0274aa207654dcb0ceb7a5323b3ec48ea33",
-      "last_updated": "2026-12-17T17:42:38.489472"
+      "hash": "d77cd58878208bc8b9070f173f2c35e957b8998a399388e6ada7757350784b29",
+      "last_updated": "2026-12-18T17:00:23.705115"
     },
     "code-review-setup.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-setup.md",
       "title": "Set up Code Review",
-      "hash": "d0867f462491d2e15ba915a837f959e0064675911cf58974a77709ffcf6a0ffd",
-      "last_updated": "2026-12-11T02:06:48.410188"
+      "hash": "871a2cdc8f80ed2cc283b26b0db312fa699f9f0cd2cdeb78f98ca2dfb62fe619",
+      "last_updated": "2026-12-18T17:00:24.309436"
     },
     "code-review-customize.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-customize.md",
@@ -256,8 +256,8 @@
     "code-review-pull-requests.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-pull-requests.md",
       "title": "Read and request reviews on a pull request",
-      "hash": "83cb25ff8bbd5a5abbc12520799ced45f889cd1d08b082b482cf0d8cfcf3fd51",
-      "last_updated": "2026-12-11T02:06:49.607871"
+      "hash": "a739f3fce3d52266d53c7b0822a69d8fd7fddf76dc3e91f89cf933c0188a2acc",
+      "last_updated": "2026-12-18T17:00:25.438122"
     },
     "code-review-costs.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-costs.md",
@@ -268,26 +268,26 @@
     "code-review-troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-troubleshooting.md",
       "title": "Troubleshoot Code Review",
-      "hash": "5583c723ec9a13d62bbd2b5239fa82ec02605418a68ccd531f3e5312c274db93",
-      "last_updated": "2026-12-11T02:06:50.856724"
+      "hash": "bd269c451fc393a5782922791175d43b375ace97ae4d3cbfe03872c876bfc093",
+      "last_updated": "2026-12-18T17:00:26.626491"
     },
     "pr-steward.md": {
       "original_url": "https://code.claude.com/docs/en/pr-steward.md",
       "title": "PR Steward",
-      "hash": "1fd798a907e08251dad42d87427e29767f61a14fa837c9c5be7c5a58674d85e7",
-      "last_updated": "2026-12-15T09:01:24.720793"
+      "hash": "7679c59c7be9658d68db6e2d622fb1b068271e461f4f8ec234a817ec816e7178",
+      "last_updated": "2026-12-18T17:00:27.241442"
     },
     "pr-steward-setup.md": {
       "original_url": "https://code.claude.com/docs/en/pr-steward-setup.md",
       "title": "Set up PR Steward",
-      "hash": "b37972dc5095b7dd77a20202db225bf7f35e00fd39dc60a5677172fc058cf934",
-      "last_updated": "2026-12-15T09:01:25.252684"
+      "hash": "14907d30126ec73dc1c784635f4fed42f565d8e219e000fe0891eaf6fa9edaaa",
+      "last_updated": "2026-12-18T17:00:27.844985"
     },
     "pr-steward-pull-requests.md": {
       "original_url": "https://code.claude.com/docs/en/pr-steward-pull-requests.md",
       "title": "Work with PR Steward on a pull request",
-      "hash": "f9f1347f119d38420d42cc41d65f566fabef04e18330521f3d902d354f1f32ea",
-      "last_updated": "2026-12-16T23:37:28.552675"
+      "hash": "b10ad5917cd0486c855ddf3f208650e987bc0ae2b4d7ad744dc32896baabd895",
+      "last_updated": "2026-12-18T17:00:28.447989"
     },
     "pr-steward-security.md": {
       "original_url": "https://code.claude.com/docs/en/pr-steward-security.md",
@@ -298,38 +298,38 @@
     "pr-steward-troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/pr-steward-troubleshooting.md",
       "title": "Troubleshoot PR Steward",
-      "hash": "28e589bae536d98a03c64b2c755ede6e7e54bd20b6ae633bec872d69e8865248",
-      "last_updated": "2026-12-15T09:01:26.845838"
+      "hash": "3aa2a57a7aa521a621be6aa7f32510537663aba7326e9c6fe0cb8ab815475c0a",
+      "last_updated": "2026-12-18T17:00:29.691269"
     },
     "approvals.md": {
       "original_url": "https://code.claude.com/docs/en/approvals.md",
       "title": "Claude Approvals",
-      "hash": "6106875567cd6e44b4af9217792fce153edca0b459d4e57c5f42dc4425125909",
-      "last_updated": "2026-12-11T02:06:54.430623"
+      "hash": "dbba03c7c0c9194e2d7378535dff2c6c946493a0784317d29103bc87b8461a01",
+      "last_updated": "2026-12-18T17:00:30.252844"
     },
     "approvals-setup.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-setup.md",
       "title": "Set up Claude Approvals",
-      "hash": "f1a2eba4a407c92b1031e05c6c375c0bc1b31d47aa0aa24979f62a17f1c0dc06",
-      "last_updated": "2026-12-17T17:42:44.866709"
+      "hash": "500f2f59a99805a2587dd8a82963d7a7ab62ce34f5c944af542a2b7a39f5fa88",
+      "last_updated": "2026-12-18T17:00:30.856517"
     },
     "approvals-pull-requests.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-pull-requests.md",
       "title": "Work with Claude Approvals on a pull request",
-      "hash": "0a357c34414128b3c3b4add709391825d74905d1b6a7e0ebb8939ecaec1216b1",
-      "last_updated": "2026-12-17T17:42:45.395621"
+      "hash": "7c35f3f92f9e5f36bf093f001a5eb3d829124e644cb2bccfa57f63762a61c06a",
+      "last_updated": "2026-12-18T17:00:31.418783"
     },
     "approvals-github-rules.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-github-rules.md",
       "title": "Claude Approvals and your GitHub rules",
-      "hash": "f13b6752fd12b17252a3afbdc4de2e976d062ee29ca526018c477ba69edf420d",
-      "last_updated": "2026-12-17T17:42:45.925194"
+      "hash": "e7569b4fc0ad82887e2739791a1aa45e3801cf23961152da0e514cc55bbddc24",
+      "last_updated": "2026-12-18T17:00:31.995728"
     },
     "approvals-policy.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-policy.md",
       "title": "Claude Approvals policy file reference",
-      "hash": "c2b843e437775ee1c440f3e13304804753bf6614487ee89e4e922b7bbd454ebd",
-      "last_updated": "2026-12-18T02:58:06.354482"
+      "hash": "99931987cf3b107660fd1d47c89edec07dbbe98d74134739faa969c938c543e3",
+      "last_updated": "2026-12-18T17:00:32.565114"
     },
     "approvals-classifiers.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-classifiers.md",
@@ -340,8 +340,8 @@
     "approvals-troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-troubleshooting.md",
       "title": "Troubleshoot Claude Approvals",
-      "hash": "529032c5be831d7796903e8b8c8c71a602cc0e83e8bb7bab3255cd661fff05b7",
-      "last_updated": "2026-12-17T17:42:47.526188"
+      "hash": "8a5acf8aa334fad8b7509ae8623a086b4a11c6203a9c2b4f772aa8addbb24e73",
+      "last_updated": "2026-12-18T17:00:33.726681"
     },
     "ship-command.md": {
       "original_url": "https://code.claude.com/docs/en/ship-command.md",
@@ -358,8 +358,8 @@
     "code-review-local.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-local.md",
       "title": "Review locally with /code-review",
-      "hash": "290cc403ab6f2bb5b186dbe35c1e393e27e318b9144e57ec22994e9a20d45837",
-      "last_updated": "2026-12-16T23:37:34.963166"
+      "hash": "f0b7ba84618db7aaabfa0531a1a75afef86c511e3ddf4499ed2cfe6c1311dc96",
+      "last_updated": "2026-12-18T17:00:35.534583"
     },
     "eval-builder.md": {
       "original_url": "https://code.claude.com/docs/en/eval-builder.md",
@@ -700,8 +700,8 @@
     "admin-setup.md": {
       "original_url": "https://code.claude.com/docs/en/admin-setup.md",
       "title": "Set up Claude Code for your organization",
-      "hash": "a261e6d5ddd8a43cf4d76c6e7d82a5f277c93b328b52216d46834e8948bbcfb9",
-      "last_updated": "2026-12-17T17:43:22.393972"
+      "hash": "c2fc3e59b559bc95424ad5701d90feb1642c5d1629d4a6bc33ffc78cd83051f6",
+      "last_updated": "2026-12-18T17:01:12.377680"
     },
     "setup.md": {
       "original_url": "https://code.claude.com/docs/en/setup.md",
@@ -880,8 +880,8 @@
     "costs.md": {
       "original_url": "https://code.claude.com/docs/en/costs.md",
       "title": "Manage costs effectively",
-      "hash": "587398ea9d194b82cca97694a8ce94f1e75cf399032fbb0b01fc483f8f87a60c",
-      "last_updated": "2026-12-17T21:36:16.972661"
+      "hash": "aad9c029fdc691c4a54c60460c435ea99e3555c6ac6144cf4199bd2539222952",
+      "last_updated": "2026-12-18T17:01:29.798551"
     },
     "analytics.md": {
       "original_url": "https://code.claude.com/docs/en/analytics.md",
@@ -916,8 +916,8 @@
     "settings-reference.md": {
       "original_url": "https://code.claude.com/docs/en/settings-reference.md",
       "title": "All settings",
-      "hash": "947aabb5e855844c76011d90b692fcdbb7c37a4942ef6725624118f95cf570f1",
-      "last_updated": "2026-12-18T02:59:01.782648"
+      "hash": "227bdf616ca356689912f6a43b47e8c978a3eae98d1a49aa73e79aff7a340c02",
+      "last_updated": "2026-12-18T17:01:34.118971"
     },
     "settings-example.md": {
       "original_url": "https://code.claude.com/docs/en/settings-example.md",
@@ -1289,13 +1289,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "fb6e09b362c9e3b04227bbf835f2ce734878cfc42a60821e24fe9ae5528913bb",
-      "last_updated": "2026-12-18T09:05:20.194056"
+      "hash": "186be3b0c6f682a392dfed176f95efbc47d01d47f93a007802930e93eaf2add5",
+      "last_updated": "2026-12-18T17:02:13.844032"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-18T09:05:20.294111",
-    "fetch_duration_seconds": 121.724655,
+    "last_fetch_completed": "2026-12-18T17:02:13.935362",
+    "fetch_duration_seconds": 134.58613,
     "total_pages_discovered": 230,
     "pages_fetched_successfully": 230,
     "pages_failed": 2,
@@ -1307,7 +1307,7 @@
     "total_files": 215,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-18T09:05:20.294259",
+  "last_updated": "2026-12-18T17:02:13.935545",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
