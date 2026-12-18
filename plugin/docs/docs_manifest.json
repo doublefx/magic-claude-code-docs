@@ -154,8 +154,8 @@
     "desktop.md": {
       "original_url": "https://code.claude.com/docs/en/desktop.md",
       "title": "Desktop application",
-      "hash": "975f3fce6e19d2fa6eeb7f83a162bcb75c0d1acddfa4d7c46dc7bdb563c2d8e7",
-      "last_updated": "2026-12-17T17:42:31.054654"
+      "hash": "269fc9bb9683ba34b9a991b28c06c781ec9037217def651a98433e88d2c7d907",
+      "last_updated": "2026-12-18T02:57:50.915646"
     },
     "desktop-ssh.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ssh.md",
@@ -328,14 +328,14 @@
     "approvals-policy.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-policy.md",
       "title": "Claude Approvals policy file reference",
-      "hash": "06ea4daa9a0897b2fe7caab8acdfaafedc87055e8b6739055180cabd1a3fe54c",
-      "last_updated": "2026-12-17T17:42:46.457783"
+      "hash": "c2b843e437775ee1c440f3e13304804753bf6614487ee89e4e922b7bbd454ebd",
+      "last_updated": "2026-12-18T02:58:06.354482"
     },
     "approvals-classifiers.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-classifiers.md",
       "title": "Claude Approvals classifiers",
-      "hash": "540481b5d456ac3df4e27246f60e16672538fa4e185d85da71731c1d9e8555fd",
-      "last_updated": "2026-12-17T17:42:46.985932"
+      "hash": "0184d12c7d9f7a379e18a9239676ab46f56748ae110aece471003f52219ba2e9",
+      "last_updated": "2026-12-18T02:58:06.885310"
     },
     "approvals-troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-troubleshooting.md",
@@ -754,8 +754,8 @@
     "feature-availability.md": {
       "original_url": "https://code.claude.com/docs/en/feature-availability.md",
       "title": "Feature availability",
-      "hash": "1505150bcddaf296811bd17a1a27c8c0114a9db8997e4514911c2a502074e1e7",
-      "last_updated": "2026-12-16T23:38:12.650986"
+      "hash": "ad00d82e1f8632a10959bd650ed60a703b0416e54b627d0081c74e82ff85d00c",
+      "last_updated": "2026-12-18T02:58:46.591223"
     },
     "amazon-bedrock.md": {
       "original_url": "https://code.claude.com/docs/en/amazon-bedrock.md",
@@ -772,8 +772,8 @@
     "claude-models-on-google-cloud-anthropic-managed.md": {
       "original_url": "https://code.claude.com/docs/en/claude-models-on-google-cloud-anthropic-managed.md",
       "title": "Claude Code with Claude Models on Google Cloud (Anthropic managed)",
-      "hash": "fc71c0152936785c2e8e369d9124821381f32b43b88e82e6553652982a140510",
-      "last_updated": "2026-12-11T02:07:42.479897"
+      "hash": "f5604ae64422062a3c8830772c45effbce590b637f88b673b64b4b3abf95ccf1",
+      "last_updated": "2026-12-18T02:58:48.186986"
     },
     "google-vertex-ai.md": {
       "original_url": "https://code.claude.com/docs/en/google-vertex-ai.md",
@@ -892,8 +892,8 @@
     "data-usage.md": {
       "original_url": "https://code.claude.com/docs/en/data-usage.md",
       "title": "Data usage",
-      "hash": "16ee3cb6be24edb2e6e0290ec29c3de317d6244e087c33c8eeb292347022d14b",
-      "last_updated": "2026-12-17T12:01:11.417226"
+      "hash": "d1f99f77a59460279253878f7df1edb4692ed2f93defe445935d4cac017b483e",
+      "last_updated": "2026-12-18T02:58:59.398887"
     },
     "zero-data-retention.md": {
       "original_url": "https://code.claude.com/docs/en/zero-data-retention.md",
@@ -907,12 +907,6 @@
       "hash": "e195dd9ef7c516688e22a206f848559b9288f44f306b4df3352607672189ee53",
       "last_updated": "2026-12-16T23:38:26.680456"
     },
-    "champion-kit.md": {
-      "original_url": "https://code.claude.com/docs/en/champion-kit.md",
-      "title": "Champion kit",
-      "hash": "808f2a172e5149968cb3a4ed63f4616019317e8e3c68542308d3e77effa85798",
-      "last_updated": "2026-12-16T05:21:05.585940"
-    },
     "settings.md": {
       "original_url": "https://code.claude.com/docs/en/settings.md",
       "title": "Settings files and precedence",
@@ -922,8 +916,8 @@
     "settings-reference.md": {
       "original_url": "https://code.claude.com/docs/en/settings-reference.md",
       "title": "All settings",
-      "hash": "0ff8adbed844698fbf45bd825097a0a7a873f5de10e51db631bc111a4e60536a",
-      "last_updated": "2026-12-17T21:36:21.406959"
+      "hash": "947aabb5e855844c76011d90b692fcdbb7c37a4942ef6725624118f95cf570f1",
+      "last_updated": "2026-12-18T02:59:01.782648"
     },
     "settings-example.md": {
       "original_url": "https://code.claude.com/docs/en/settings-example.md",
@@ -1000,8 +994,8 @@
     "self-hosted-environments-deploy.md": {
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-deploy.md",
       "title": "Deploy self-hosted environments to production",
-      "hash": "6ce729e067c8d5b745ae792094efddc1ef05d88c10d67dfe913bf567b6419c56",
-      "last_updated": "2026-12-16T05:21:14.576060"
+      "hash": "eae543894d281097796c998b7e1a6c00db575a6f055492e808daff15b705ad98",
+      "last_updated": "2026-12-18T02:59:08.742791"
     },
     "self-hosted-environments-configuration.md": {
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-configuration.md",
@@ -1036,8 +1030,8 @@
     "fast-mode.md": {
       "original_url": "https://code.claude.com/docs/en/fast-mode.md",
       "title": "Speed up responses with fast mode",
-      "hash": "db02a0c24cd937bca47996781e71b2a6bc8728e8e2b0a35921ba432c97298c7f",
-      "last_updated": "2026-12-16T16:26:39.089487"
+      "hash": "e59a83c15a1aa6445a3b307aad9f0a74099e600314672bbcae9942899a16c92d",
+      "last_updated": "2026-12-18T02:59:11.947928"
     },
     "advisor.md": {
       "original_url": "https://code.claude.com/docs/en/advisor.md",
@@ -1295,24 +1289,25 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "0682e93ad1c264f87fd8db092ba23015aa55d49ab28882db9156763acf04afed",
-      "last_updated": "2026-12-17T21:36:59.808111"
+      "hash": "9026f96018eca21bab2842f6206901dd36489717ef5554965b0c61781631a87f",
+      "last_updated": "2026-12-18T02:59:39.235045"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-17T21:36:59.838876",
-    "fetch_duration_seconds": 125.430082,
+    "last_fetch_completed": "2026-12-18T02:59:39.262315",
+    "fetch_duration_seconds": 122.18558,
     "total_pages_discovered": 230,
-    "pages_fetched_successfully": 231,
-    "pages_failed": 1,
+    "pages_fetched_successfully": 230,
+    "pages_failed": 2,
     "failed_pages": [
-      "https://code.claude.com/docs/en/claude-tag.md"
+      "https://code.claude.com/docs/en/claude-tag.md",
+      "https://code.claude.com/docs/en/champion-kit.md"
     ],
     "llms_txt_url": "https://code.claude.com/docs/llms.txt",
-    "total_files": 216,
+    "total_files": 215,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-17T21:36:59.839042",
+  "last_updated": "2026-12-18T02:59:39.262491",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
