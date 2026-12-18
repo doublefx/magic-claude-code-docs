@@ -196,8 +196,8 @@
     "desktop-ios-simulator.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator.md",
       "title": "Test iOS apps in the simulator",
-      "hash": "7305dc829219b6aee353efdc8c5614f260757be9badc62e14dd6434a98a715b7",
-      "last_updated": "2026-12-17T17:42:34.784239"
+      "hash": "4f0988dc43169c75dadbfa99b2031a6f8cedcdae5a6281ad43bac06d50351d7b",
+      "last_updated": "2026-12-18T09:03:35.974267"
     },
     "vs-code.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code.md",
@@ -718,14 +718,14 @@
     "managed-settings.md": {
       "original_url": "https://code.claude.com/docs/en/managed-settings.md",
       "title": "Deploy managed settings",
-      "hash": "2bf973c65dd0da7695bf589a4c90435497fe8cfadb21eb4b5dd6065b4cc45c05",
-      "last_updated": "2026-12-16T23:38:09.420772"
+      "hash": "9b54d05e6d3e1678271edb842dd93817f008341e2a3d7a9c2811d49056b9e27e",
+      "last_updated": "2026-12-18T09:04:24.512755"
     },
     "server-managed-settings.md": {
       "original_url": "https://code.claude.com/docs/en/server-managed-settings.md",
       "title": "Configure server-managed settings",
-      "hash": "2473dc372bcd519a9f4231993bf287733b7c0c5f4b2a96474523325402a2a2c0",
-      "last_updated": "2026-12-16T16:26:10.380950"
+      "hash": "653a9177ad5387e8d5fc18efcbc40ba755f51872b3197581e326ec8010184f58",
+      "last_updated": "2026-12-18T09:04:25.047244"
     },
     "managed-mcp.md": {
       "original_url": "https://code.claude.com/docs/en/managed-mcp.md",
@@ -802,8 +802,8 @@
     "devcontainer.md": {
       "original_url": "https://code.claude.com/docs/en/devcontainer.md",
       "title": "Development containers",
-      "hash": "3d9bec507ca981aa0e3ad6935ead950f75213e47b253f934828ce376d51d2a73",
-      "last_updated": "2026-12-11T02:07:45.338408"
+      "hash": "a62e8faf01782fec4673c4865101b5e645b7434cc5abed9b3cf0b5484ae9e8bb",
+      "last_updated": "2026-12-18T09:04:31.958886"
     },
     "gateways.md": {
       "original_url": "https://code.claude.com/docs/en/gateways.md",
@@ -1289,13 +1289,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "9026f96018eca21bab2842f6206901dd36489717ef5554965b0c61781631a87f",
-      "last_updated": "2026-12-18T02:59:39.235045"
+      "hash": "fb6e09b362c9e3b04227bbf835f2ce734878cfc42a60821e24fe9ae5528913bb",
+      "last_updated": "2026-12-18T09:05:20.194056"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-18T02:59:39.262315",
-    "fetch_duration_seconds": 122.18558,
+    "last_fetch_completed": "2026-12-18T09:05:20.294111",
+    "fetch_duration_seconds": 121.724655,
     "total_pages_discovered": 230,
     "pages_fetched_successfully": 230,
     "pages_failed": 2,
@@ -1307,7 +1307,7 @@
     "total_files": 215,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-18T02:59:39.262491",
+  "last_updated": "2026-12-18T09:05:20.294259",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
