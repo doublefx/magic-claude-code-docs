@@ -1337,13 +1337,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "8dd4ddad9bd87b3cc74f6f459b45fe3e1d9e1a532b8c90d78ec967329ca5a0e4",
-      "last_updated": "2026-12-20T19:00:07.377677"
+      "hash": "446dacb46b11912e513a74349074a0650f6a7b66f8a09e79d23e9a119e34a2dc",
+      "last_updated": "2026-12-21T00:01:50.699605"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-20T19:00:07.461502",
-    "fetch_duration_seconds": 141.477348,
+    "last_fetch_completed": "2026-12-21T00:01:50.775411",
+    "fetch_duration_seconds": 130.021348,
     "total_pages_discovered": 238,
     "pages_fetched_successfully": 238,
     "pages_failed": 2,
@@ -1355,7 +1355,7 @@
     "total_files": 223,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-20T19:00:07.461682",
+  "last_updated": "2026-12-21T00:01:50.775562",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
