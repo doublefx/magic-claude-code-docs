@@ -46,8 +46,8 @@
     "prompt-caching.md": {
       "original_url": "https://code.claude.com/docs/en/prompt-caching.md",
       "title": "How Claude Code uses prompt caching",
-      "hash": "40c7d059ac906ac059751a7606e1447b1d33cd5950db2ac7a59f8e0fa4c539bd",
-      "last_updated": "2026-12-21T22:17:01.731607"
+      "hash": "dd0162ecb5e5dc95ee3086088e4cc3a99b1d4957aede56e6a41176ab4952ab53",
+      "last_updated": "2026-12-23T00:50:59.399901"
     },
     "memory.md": {
       "original_url": "https://code.claude.com/docs/en/memory.md",
@@ -88,8 +88,8 @@
     "remote-control.md": {
       "original_url": "https://code.claude.com/docs/en/remote-control.md",
       "title": "Continue local sessions from any device with Remote Control",
-      "hash": "7540b44c635a6caf036b9a9853d97df8ffa1b9a8b1f9a792463ec6c32346ebfc",
-      "last_updated": "2026-12-22T04:39:33.088799"
+      "hash": "eff03c3976ee2b8a69d28cb5974d0200a8bc8e5c2dbf7d82a302bce6a97cbd13",
+      "last_updated": "2026-12-23T00:51:03.178289"
     },
     "claude-projects.md": {
       "original_url": "https://code.claude.com/docs/en/claude-projects.md",
@@ -100,8 +100,8 @@
     "mobile.md": {
       "original_url": "https://code.claude.com/docs/en/mobile.md",
       "title": "Claude Code on mobile",
-      "hash": "69cb0ea0d17ebd3f5ce9cad9c27470607fed6a72d4d31953a27c0f7bf3119f8e",
-      "last_updated": "2026-12-22T04:39:34.194301"
+      "hash": "38216eb8f2b5794d66f2fcff192032b7e149537e767bf2249f16712b63008761",
+      "last_updated": "2026-12-23T00:51:04.267099"
     },
     "chrome.md": {
       "original_url": "https://code.claude.com/docs/en/chrome.md",
@@ -514,8 +514,8 @@
     "troubleshoot-install.md": {
       "original_url": "https://code.claude.com/docs/en/troubleshoot-install.md",
       "title": "Troubleshoot installation and login",
-      "hash": "11c272d4a9e40be1c1839ea07ab8f0c48692162d24fd3d9f4703412da8416b10",
-      "last_updated": "2026-12-21T22:17:46.345100"
+      "hash": "4d5eab70637d7cf7a58815c4ef0ef812d4b7399909b6b405f1346b1da84fee0f",
+      "last_updated": "2026-12-23T00:51:41.778443"
     },
     "troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/agent-sdk/troubleshooting.md",
@@ -532,8 +532,8 @@
     "errors.md": {
       "original_url": "https://code.claude.com/docs/en/errors.md",
       "title": "Error reference",
-      "hash": "776a644b3f6f00da5ef44c7a4a69737feb04b9437e1de03f6101b73597097d7a",
-      "last_updated": "2026-12-22T04:40:14.842507"
+      "hash": "d387719f4413e114f5cb1bd76ce8af821b86c3468e12169c00dabcd229cd4f98",
+      "last_updated": "2026-12-23T00:51:43.448578"
     },
     "install.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/install.md",
@@ -706,8 +706,8 @@
     "setup.md": {
       "original_url": "https://code.claude.com/docs/en/setup.md",
       "title": "Advanced setup",
-      "hash": "b8793a96eb71b25b149e461301422e73b92b2fbc125d01ca299f07be486ba03a",
-      "last_updated": "2026-12-16T23:38:08.339635"
+      "hash": "27912328f396f40670d0c76b7f5a618986fd7777a4adef797c40c2166282e5c4",
+      "last_updated": "2026-12-23T00:52:01.325380"
     },
     "authentication.md": {
       "original_url": "https://code.claude.com/docs/en/authentication.md",
@@ -718,8 +718,8 @@
     "managed-settings.md": {
       "original_url": "https://code.claude.com/docs/en/managed-settings.md",
       "title": "Deploy managed settings",
-      "hash": "5b2409a1bb11621ea4df4a2b255294015229f405055355f2e0e789e4f8f64c37",
-      "last_updated": "2026-12-22T04:40:34.565539"
+      "hash": "e906676b88b5849d3a1b14d6fc9102987bce82384597042e9f0b5bbbbfe2d2e5",
+      "last_updated": "2026-12-23T00:52:02.402404"
     },
     "server-managed-settings.md": {
       "original_url": "https://code.claude.com/docs/en/server-managed-settings.md",
@@ -910,14 +910,14 @@
     "settings.md": {
       "original_url": "https://code.claude.com/docs/en/settings.md",
       "title": "Settings files and precedence",
-      "hash": "2bcfa3922abd19838dec8831c74c210ea5de6efcb87bfa62c9a132efd97da9ce",
-      "last_updated": "2026-12-22T04:40:53.141748"
+      "hash": "0f94eb4bb232af7a56e53e1cdc85a41a3bb6ab0d2178c7e2c778029b9ade8720",
+      "last_updated": "2026-12-23T00:52:20.356325"
     },
     "settings-reference.md": {
       "original_url": "https://code.claude.com/docs/en/settings-reference.md",
       "title": "All settings",
-      "hash": "4f566b6ea6aadef65e8801afcfb2e6127142118e22a155267bac472fe6607f17",
-      "last_updated": "2026-12-22T04:40:53.779070"
+      "hash": "d514f0e6c59acbd585257dea7c2b809d0426f0922948b0db282b0356137bd0dd",
+      "last_updated": "2026-12-23T00:52:20.931104"
     },
     "settings-example.md": {
       "original_url": "https://code.claude.com/docs/en/settings-example.md",
@@ -958,8 +958,8 @@
     "sandbox-setup.md": {
       "original_url": "https://code.claude.com/docs/en/sandbox-setup.md",
       "title": "Set up Bash sandboxing",
-      "hash": "3c6152879b4ca023a0904742533d9ac29643a23cfa2c74728bf03ce3b7547954",
-      "last_updated": "2026-12-16T23:38:32.092079"
+      "hash": "233d7f0ea881928ec01e592a566404b3e59ec8a1babd3fbc071063ba89b3a432",
+      "last_updated": "2026-12-23T00:52:24.704279"
     },
     "sandbox-reference.md": {
       "original_url": "https://code.claude.com/docs/en/sandbox-reference.md",
@@ -1144,14 +1144,14 @@
     "env-vars.md": {
       "original_url": "https://code.claude.com/docs/en/env-vars.md",
       "title": "Environment variables",
-      "hash": "5adb2a91722b594196fad9d8f4d6fe7b0feb9020b0cc697a7a4a43b94ad3f2b5",
-      "last_updated": "2026-12-22T04:41:15.201556"
+      "hash": "3778dc8526d646f5e3ba59b396eb6903956de056421bda73dc4878e738097753",
+      "last_updated": "2026-12-23T00:52:41.949391"
     },
     "tools-reference.md": {
       "original_url": "https://code.claude.com/docs/en/tools-reference.md",
       "title": "Tools reference",
-      "hash": "8f810eccb0b9a0e0f762aeb75c9fe8b1fb2f748cf6f0ab9838082212927e58c9",
-      "last_updated": "2026-12-22T04:41:15.761847"
+      "hash": "de1a6433e061ed1cd7fb0e5ae48c2083b087713e3082aa753c5a3d8d498f8d08",
+      "last_updated": "2026-12-23T00:52:42.490366"
     },
     "interactive-mode.md": {
       "original_url": "https://code.claude.com/docs/en/interactive-mode.md",
@@ -1337,13 +1337,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "d78b9b245e9e0197476bbd8439246bcaf56c9a16e962c3a4fe9de55a06bb9a0b",
-      "last_updated": "2026-12-22T20:39:14.315203"
+      "hash": "f469caceb416c4083880fbf73e7c0c27929c12dbbfcecfc314c35d3adb9559f5",
+      "last_updated": "2026-12-23T00:53:02.998811"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-22T20:39:14.458170",
-    "fetch_duration_seconds": 133.607061,
+    "last_fetch_completed": "2026-12-23T00:53:03.056092",
+    "fetch_duration_seconds": 127.709448,
     "total_pages_discovered": 238,
     "pages_fetched_successfully": 238,
     "pages_failed": 2,
@@ -1355,7 +1355,7 @@
     "total_files": 223,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-22T20:39:14.458325",
+  "last_updated": "2026-12-23T00:53:03.056265",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
