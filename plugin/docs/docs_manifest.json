@@ -16,8 +16,8 @@
       "original_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
       "original_raw_url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
       "source": "claude-code-repository",
-      "hash": "753a29d7af882c10332585b25b171e31ef0b190616159e974551a0552b3bc3c6",
-      "last_updated": "2026-12-22T20:39:14.457804"
+      "hash": "d606cd488672e8b666fa4959cc27db18887010fe2155e2542f1100df89d03342",
+      "last_updated": "2026-12-23T09:19:35.805748"
     },
     "how-claude-code-works.md": {
       "original_url": "https://code.claude.com/docs/en/how-claude-code-works.md",
@@ -1342,8 +1342,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-23T00:53:03.056092",
-    "fetch_duration_seconds": 127.709448,
+    "last_fetch_completed": "2026-12-23T09:19:35.806238",
+    "fetch_duration_seconds": 126.275204,
     "total_pages_discovered": 238,
     "pages_fetched_successfully": 238,
     "pages_failed": 2,
@@ -1355,7 +1355,7 @@
     "total_files": 223,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-23T00:53:03.056265",
+  "last_updated": "2026-12-23T09:19:35.806412",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
