@@ -16,8 +16,8 @@
       "original_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
       "original_raw_url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
       "source": "claude-code-repository",
-      "hash": "d606cd488672e8b666fa4959cc27db18887010fe2155e2542f1100df89d03342",
-      "last_updated": "2026-12-23T09:19:35.805748"
+      "hash": "a0270498af376e5e16c307e3dd10d97489e9bdfcd9cffff35eec2fc3ccb3bb08",
+      "last_updated": "2026-12-24T09:37:05.175273"
     },
     "how-claude-code-works.md": {
       "original_url": "https://code.claude.com/docs/en/how-claude-code-works.md",
@@ -196,8 +196,8 @@
     "desktop-ios-simulator.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator.md",
       "title": "Test iOS apps in the simulator",
-      "hash": "7f935b279051e91613a7028be6293f0749f3642f901ab24c0a863dc6f935f84a",
-      "last_updated": "2026-12-22T04:39:43.474433"
+      "hash": "0bdcb1e6e9dcacd612d22667d80d519c6a38fba30d0e052506b555e490f77627",
+      "last_updated": "2026-12-24T09:35:15.954725"
     },
     "vs-code.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code.md",
@@ -1342,8 +1342,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-23T18:22:10.787092",
-    "fetch_duration_seconds": 127.145848,
+    "last_fetch_completed": "2026-12-24T09:37:05.175634",
+    "fetch_duration_seconds": 126.766381,
     "total_pages_discovered": 238,
     "pages_fetched_successfully": 238,
     "pages_failed": 2,
@@ -1355,7 +1355,7 @@
     "total_files": 223,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-23T18:22:10.787275",
+  "last_updated": "2026-12-24T09:37:05.175788",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
