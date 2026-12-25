@@ -88,14 +88,14 @@
     "remote-control.md": {
       "original_url": "https://code.claude.com/docs/en/remote-control.md",
       "title": "Continue local sessions from any device with Remote Control",
-      "hash": "644da9a8bdc86123489ee121fb406e952f2c596355455f9e4fb7dc6f2c1a56f3",
-      "last_updated": "2026-12-23T18:20:11.561940"
+      "hash": "94c130bf641aefdb86e8bbce341f754c5ceefb293a675406bd931678749ffc4e",
+      "last_updated": "2026-12-25T20:18:08.164995"
     },
     "claude-projects.md": {
       "original_url": "https://code.claude.com/docs/en/claude-projects.md",
       "title": "Let Claude coordinate ongoing work with Projects",
-      "hash": "46b0384eeda04b8246cdb80bc5d3dcca7780d321ef1ac785d138080f8c4ded96",
-      "last_updated": "2026-12-23T18:20:12.095456"
+      "hash": "b86789a3d1810f414e07f013cdad792ef353dba446226e09117c6ddd3ef239b3",
+      "last_updated": "2026-12-25T20:18:08.710269"
     },
     "mobile.md": {
       "original_url": "https://code.claude.com/docs/en/mobile.md",
@@ -1337,13 +1337,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "e6919e77c3d6bc735592d34d73c5ae2df6d8855e91cbff91e2fc5e4f44ef69ef",
-      "last_updated": "2026-12-23T18:22:10.752343"
+      "hash": "b4467b005fe5c1ab46811b1a14bcfa1bc9567d436329edd9f50e2fa590d285ca",
+      "last_updated": "2026-12-25T20:20:10.400483"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-24T09:37:05.175634",
-    "fetch_duration_seconds": 126.766381,
+    "last_fetch_completed": "2026-12-25T20:20:10.483285",
+    "fetch_duration_seconds": 130.100283,
     "total_pages_discovered": 238,
     "pages_fetched_successfully": 238,
     "pages_failed": 2,
@@ -1355,7 +1355,7 @@
     "total_files": 223,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-24T09:37:05.175788",
+  "last_updated": "2026-12-25T20:20:10.483435",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
