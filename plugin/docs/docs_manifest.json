@@ -130,8 +130,8 @@
     "claude-code-on-the-web.md": {
       "original_url": "https://code.claude.com/docs/en/claude-code-on-the-web.md",
       "title": "Use Claude Code in the cloud",
-      "hash": "300a8fa6818e6f712696ba0eaf83b9c1ebc7cd93270bc376eac651a3ffb28edb",
-      "last_updated": "2026-12-28T21:45:50.238102"
+      "hash": "23ab3bb2d415442c31425667d5218f7ab18e41febfa63ea5da5f1291511b7c51",
+      "last_updated": "2026-12-29T14:07:18.476572"
     },
     "share-sessions.md": {
       "original_url": "https://code.claude.com/docs/en/share-sessions.md",
@@ -202,14 +202,14 @@
     "vs-code.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code.md",
       "title": "Use Claude Code in VS Code",
-      "hash": "e10cac656ac7292452849f98753d3004e833c13a5b9e265e1022e7674511e704",
-      "last_updated": "2026-12-11T02:06:44.379894"
+      "hash": "571f24d3ba2d5125799e646419e2568cdc8bd1fc7e7f32e478c7049f20fe52b1",
+      "last_updated": "2026-12-29T14:07:24.939071"
     },
     "vs-code-guide.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code-guide.md",
       "title": "Use the VS Code extension",
-      "hash": "3ef355423b00d10a90ab5ca7344ba7f01e522bf4d9ec95524abaf8717de7647f",
-      "last_updated": "2026-12-16T16:25:21.787330"
+      "hash": "7f0ac4b8730e7c8d419857b4fbf72b1c860c8b077bd298c4d8def1d367d36805",
+      "last_updated": "2026-12-29T14:07:25.476591"
     },
     "vs-code-settings.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code-settings.md",
@@ -334,8 +334,8 @@
     "approvals-classifiers.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-classifiers.md",
       "title": "Claude Approvals classifiers",
-      "hash": "d0d66da09265fbae50b9bcefe1b95a5203ba4d2ce0a18edf93683e9c9266929d",
-      "last_updated": "2026-12-29T05:07:29.106062"
+      "hash": "2811e34703670d8b67e12daa0329d5218b068e89aeb94f34cf94322867392aae",
+      "last_updated": "2026-12-29T14:07:36.747121"
     },
     "approvals-troubleshooting.md": {
       "original_url": "https://code.claude.com/docs/en/approvals-troubleshooting.md",
@@ -418,8 +418,8 @@
     "agent-view.md": {
       "original_url": "https://code.claude.com/docs/en/agent-view.md",
       "title": "Manage multiple agents with agent view",
-      "hash": "e07c42de341171fa3fd66d19910b10ccba7e07338ed277dd70bb5648bda8d206",
-      "last_updated": "2026-12-22T04:40:04.136682"
+      "hash": "f80f192a1519793ec8813f59976c85608fffc35351966c9ff02c4fa4a503258d",
+      "last_updated": "2026-12-29T14:07:44.261864"
     },
     "agent-teams.md": {
       "original_url": "https://code.claude.com/docs/en/agent-teams.md",
@@ -958,8 +958,8 @@
     "sandbox-setup.md": {
       "original_url": "https://code.claude.com/docs/en/sandbox-setup.md",
       "title": "Set up Bash sandboxing",
-      "hash": "1fa602c5228597cb78f5baf0ec75b73f3776d1b443ce86d29912b3b24fe27762",
-      "last_updated": "2026-12-28T21:47:07.386148"
+      "hash": "893902c3ec27dd64d06b22a23701e3252d9456ba47ee8148b50b523d03c71743",
+      "last_updated": "2026-12-29T14:08:35.716666"
     },
     "sandbox-reference.md": {
       "original_url": "https://code.claude.com/docs/en/sandbox-reference.md",
@@ -976,8 +976,8 @@
     "cloud-environments.md": {
       "original_url": "https://code.claude.com/docs/en/cloud-environments.md",
       "title": "Configure cloud environments",
-      "hash": "0e42ec98a41cda4fc22bf53d01a5e83dd9c9604bd3b9d7ad1064596381adbeed",
-      "last_updated": "2026-12-27T19:17:26.940870"
+      "hash": "a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213",
+      "last_updated": "2026-12-29T14:08:37.346470"
     },
     "self-hosted-environments.md": {
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments.md",
@@ -1120,8 +1120,8 @@
     "voice-dictation.md": {
       "original_url": "https://code.claude.com/docs/en/voice-dictation.md",
       "title": "Voice dictation",
-      "hash": "f8ab9676fc3524a3524ef883c8ae253fa137f97796a87e9783f961798b67a2e8",
-      "last_updated": "2026-12-11T02:08:13.110154"
+      "hash": "a91029f6aa5f64c176d3ccb12e102c7aaa6345ec68cbb341ac7f9605e83fb697",
+      "last_updated": "2026-12-29T14:08:50.302845"
     },
     "statusline.md": {
       "original_url": "https://code.claude.com/docs/en/statusline.md",
@@ -1337,13 +1337,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "61fa34ef0786e8817ede1ec90b4d237497326c29bc50c7a9def0158854aa721a",
-      "last_updated": "2026-12-29T05:09:07.608070"
+      "hash": "8dd06a72a7746c11666450c3106c719ac7917ae760a4b4053edd12ff8be1802d",
+      "last_updated": "2026-12-29T14:09:14.084287"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-29T05:09:07.637393",
-    "fetch_duration_seconds": 131.776897,
+    "last_fetch_completed": "2026-12-29T14:09:14.210283",
+    "fetch_duration_seconds": 127.414381,
     "total_pages_discovered": 238,
     "pages_fetched_successfully": 238,
     "pages_failed": 2,
@@ -1355,7 +1355,7 @@
     "total_files": 223,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-29T05:09:07.637774",
+  "last_updated": "2026-12-29T14:09:14.210461",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
