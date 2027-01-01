@@ -124,8 +124,8 @@
     "web-quickstart.md": {
       "original_url": "https://code.claude.com/docs/en/web-quickstart.md",
       "title": "Get started with Claude Code in the cloud",
-      "hash": "281d7c35a2ec04b79a62de6239b4943a183f6a782be42e9a369c988d2befc0a8",
-      "last_updated": "2026-12-21T22:17:09.390789"
+      "hash": "bdf68fd52a54ab57030bab9819d0d05a96407c8f7226a1956a5ca998dc2c2edb",
+      "last_updated": "2027-01-01T19:10:34.022695"
     },
     "claude-code-on-the-web.md": {
       "original_url": "https://code.claude.com/docs/en/claude-code-on-the-web.md",
@@ -196,8 +196,8 @@
     "desktop-ios-simulator.md": {
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator.md",
       "title": "Test iOS apps in the simulator",
-      "hash": "0bdcb1e6e9dcacd612d22667d80d519c6a38fba30d0e052506b555e490f77627",
-      "last_updated": "2026-12-24T09:35:15.954725"
+      "hash": "ff8b868b66ffe9946cab519c70b226fa3e3a6df7a09bf0dac756c1d357b44c86",
+      "last_updated": "2027-01-01T19:10:40.566001"
     },
     "vs-code.md": {
       "original_url": "https://code.claude.com/docs/en/vs-code.md",
@@ -244,8 +244,8 @@
     "code-review-setup.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-setup.md",
       "title": "Set up Code Review",
-      "hash": "871a2cdc8f80ed2cc283b26b0db312fa699f9f0cd2cdeb78f98ca2dfb62fe619",
-      "last_updated": "2026-12-18T17:00:24.309436"
+      "hash": "bb1a4d4c60507fdc96fa702c686d8d091a238c00593d446e9dbd0887bb295e05",
+      "last_updated": "2027-01-01T19:10:44.928604"
     },
     "code-review-customize.md": {
       "original_url": "https://code.claude.com/docs/en/code-review-customize.md",
@@ -286,8 +286,8 @@
     "pr-steward-pull-requests.md": {
       "original_url": "https://code.claude.com/docs/en/pr-steward-pull-requests.md",
       "title": "Work with PR Steward on a pull request",
-      "hash": "e4cbb2067e00a56a37c8e3626b80778784afc68c96079af93bb6de77ffd598f2",
-      "last_updated": "2026-12-23T18:20:29.394606"
+      "hash": "dde87d93a7ae5aae89c3973a3381663a62ddcc3f85d09eb9650c783a9f1e020a",
+      "last_updated": "2027-01-01T19:10:48.718461"
     },
     "pr-steward-security.md": {
       "original_url": "https://code.claude.com/docs/en/pr-steward-security.md",
@@ -466,8 +466,8 @@
     "artifacts.md": {
       "original_url": "https://code.claude.com/docs/en/artifacts.md",
       "title": "Share session output as artifacts",
-      "hash": "f1809e28a4777639072c76f138bcab54ff33dd31fa99514edbcafab105a2c678",
-      "last_updated": "2026-12-28T21:46:20.326967"
+      "hash": "ac83e6e93f49a1d36832f1117d72db3126c7d465f44168a12b783912c85ea8f5",
+      "last_updated": "2027-01-01T19:11:05.058617"
     },
     "hooks-guide.md": {
       "original_url": "https://code.claude.com/docs/en/hooks-guide.md",
@@ -532,8 +532,8 @@
     "errors.md": {
       "original_url": "https://code.claude.com/docs/en/errors.md",
       "title": "Error reference",
-      "hash": "e85700eb558414205a416345046b48d1b6fdc56dca02d68ec5544a8f9ca000f8",
-      "last_updated": "2026-12-28T21:46:26.285375"
+      "hash": "137c712bef8af309ee5ec1d5961a4be73340feeec9141e2ad96c78117d3e4606",
+      "last_updated": "2027-01-01T19:11:11.064996"
     },
     "install.md": {
       "original_url": "https://code.claude.com/docs/en/plugins/install.md",
@@ -724,8 +724,8 @@
     "server-managed-settings.md": {
       "original_url": "https://code.claude.com/docs/en/server-managed-settings.md",
       "title": "Configure server-managed settings",
-      "hash": "f72d748d9453f8321c33418c9e3bacb53fe4a2929e96139e0fa09ac3cacaf52d",
-      "last_updated": "2026-12-26T09:12:30.983939"
+      "hash": "39f7df7986d20947b7d158fecb5ae5034ce1799f6d17f3e2736735f36c3ae3c5",
+      "last_updated": "2027-01-01T19:11:30.601704"
     },
     "managed-mcp.md": {
       "original_url": "https://code.claude.com/docs/en/managed-mcp.md",
@@ -742,8 +742,8 @@
     "sandbox-admin-config.md": {
       "original_url": "https://code.claude.com/docs/en/sandbox-admin-config.md",
       "title": "Require Bash sandboxing for your organization",
-      "hash": "1b7bc98ea7da2c1a0347ac56efd9fd56e59aa471bf6b531f5f08ca6ee46b596a",
-      "last_updated": "2026-12-22T04:40:36.839265"
+      "hash": "8faa94ece801746f7f49a3e2cad540dad1b240b7434dfcfa71b13ac4c021c6fc",
+      "last_updated": "2027-01-01T19:11:32.301014"
     },
     "third-party-integrations.md": {
       "original_url": "https://code.claude.com/docs/en/third-party-integrations.md",
@@ -916,8 +916,8 @@
     "settings-reference.md": {
       "original_url": "https://code.claude.com/docs/en/settings-reference.md",
       "title": "All settings",
-      "hash": "004163a3213075be9f8140c1526a6145fde6de78d563873ad78846dee8637cbf",
-      "last_updated": "2026-12-29T05:08:25.261224"
+      "hash": "dfa75c4ae85f5602f397cfabc2d9370905f453160bcbab7f41bcd814d204773a",
+      "last_updated": "2027-01-01T19:11:49.746949"
     },
     "settings-example.md": {
       "original_url": "https://code.claude.com/docs/en/settings-example.md",
@@ -1337,13 +1337,13 @@
       "original_url": "https://code.claude.com/docs/en/claude_code_docs_map.md",
       "title": "Documentation Map",
       "source": "docs-map",
-      "hash": "8dd06a72a7746c11666450c3106c719ac7917ae760a4b4053edd12ff8be1802d",
-      "last_updated": "2026-12-29T14:09:14.084287"
+      "hash": "a331d824156b6aa405b2816d3a6510b0e113e20ec8a69793f5ff885ebb95d76f",
+      "last_updated": "2027-01-01T19:12:32.072546"
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-29T14:09:14.210283",
-    "fetch_duration_seconds": 127.414381,
+    "last_fetch_completed": "2027-01-01T19:12:32.122131",
+    "fetch_duration_seconds": 129.584963,
     "total_pages_discovered": 238,
     "pages_fetched_successfully": 238,
     "pages_failed": 2,
@@ -1355,7 +1355,7 @@
     "total_files": 223,
     "fetch_tool_version": "4.0"
   },
-  "last_updated": "2026-12-29T14:09:14.210461",
+  "last_updated": "2027-01-01T19:12:32.122277",
   "base_url": "https://raw.githubusercontent.com/doublefx/magic-claude-code-docs/main/plugin/docs/",
   "github_repository": "doublefx/magic-claude-code-docs",
   "github_ref": "main",
